@@ -1,0 +1,35 @@
+[
+    {
+        "id": "msg_69bbf2a31e4964.58304945",
+        "name": "Michael Piksa",
+        "email": "piksamichael@gmail.com",
+        "subject": "Poptávka",
+        "message": "chci ti vymdat hubu",
+        "created_at": "2026-03-19 13:57:07",
+        "reply_sent": false,
+        "reply_text": "",
+        "reply_sent_at": null
+    },
+    {
+        "id": "msg_69bbf2c5bfed67.32333445",
+        "name": "Daniel Šedivec",
+        "email": "dandasedivej@gmail.com",
+        "subject": "Jebačka",
+        "message": "Jebal bych tě ze zadu hajzle",
+        "created_at": "2026-03-19 13:57:41",
+        "reply_sent": false,
+        "reply_text": "",
+        "reply_sent_at": null
+    },
+    {
+        "id": "msg_69c264a38a5016.43853994",
+        "name": "Petr",
+        "email": "michaelpiksa@gmail.com",
+        "subject": "kokot",
+        "message": "fafafafafafaf",
+        "created_at": "2026-03-24 11:17:07",
+        "reply_sent": false,
+        "reply_text": "",
+        "reply_sent_at": null
+    }
+]
